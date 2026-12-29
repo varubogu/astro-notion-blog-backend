@@ -13,14 +13,14 @@
 		"wrangler": "wrangler"
 	},
 	"dependencies": {
-		"@notionhq/client": "^5.34.0",
-		"hono": "^5.0.3",
-		"typescript": "^7.0.2",
+		"@notionhq/client": "^5.35.2",
+		"hono": "^5.0.5",
+		"typescript": "^7.1.2",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.12",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.171.0"
+		"wrangler": "^4.177.0"
 	}
 }
